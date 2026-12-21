@@ -196,12 +196,13 @@ body{
     justify-content: center;
     box-sizing: border-box;
   }
-  h1 {
-    color: #ffffff
-  }
+  
 
   #spacer {
     height: 48px;
   }
 }
+h1 {
+    color: #ffffff
+  }
 
