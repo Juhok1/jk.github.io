@@ -4,7 +4,7 @@
 body{
   background:
       radial-gradient(
-        ellipse at 50% 50%,    /*Defines the shape to be ellipse at 50% and at 20%*/
+        ellipse at 20% 20%,    /*Defines the shape to be ellipse at 50% and at 20%*/
         rgba(255, 115, 0, 0.447) 0%,  /*Creates a subtle white glow effect in the center of the page*/
         rgba(255, 115, 0, 0.08) 35%,  /*Creates a warm orange glow effect in the center of the page*/
         transparent 75%  /*Gradient changes to fully transparent at 70%*/
