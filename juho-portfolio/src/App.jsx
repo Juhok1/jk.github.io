@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <header className="navbar">
-        <a className="logo" href="#home">Juho</a>
+        <a className="logo">Juho</a>
 
         <nav>
           <a href="#about">Minusta</a> 
