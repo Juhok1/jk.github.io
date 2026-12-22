@@ -40,10 +40,10 @@ body{
 }
 
 /* Oma profiilikuva */
-.hero .base {
+.hero .profile-image {
   display: block;
-  width: 30px;
-  height: 10px;
+  width: 100px;
+  height: 60px;
   object-fit: cover;
   border-radius: 12px;
 }
