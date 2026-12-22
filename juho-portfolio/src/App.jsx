@@ -8,20 +8,6 @@ function App() {
 
   return (
     <>
-      <header className="navbar">
-        <a className="logo">Juho</a>
-
-        <nav>
-          <a href="#about">Minusta</a> 
-          </nav>
-          <nav>
-          <a href="#projects">Projektit</a>
-          </nav>
-          <nav>
-          <a href="#contact">Yhteystiedot</a>
-          </nav>
-        
-      </header>
 
       <main>
         <section id="home" className="hero-section">
@@ -35,6 +21,15 @@ function App() {
             <a className="button" href="#projects">
               Tutustu projekteihin
             </a>
+            <nav>
+          <a href="#about">Minusta</a> 
+          </nav>
+          <nav>
+          <a href="#projects">Projektit</a>
+          </nav>
+          <nav>
+          <a href="#contact">Yhteystiedot</a>
+          </nav>
           </div>
 
           <img
