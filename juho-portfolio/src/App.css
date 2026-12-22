@@ -44,7 +44,7 @@ body{
 /* Oma profiilikuva */
 .hero-section{
   display: flex;  /*Flexbox is used*/
-  justify-content: space-between;    /* Defines how the elemenrs are located horizontally. Space between: there is as much space between the elements as possible. */
+  justify-content: space-between;    /* Defines how the elements are located horizontally. space-between: there is as much space between the elements as possible. */
   align-items: flex-start;  /*Defines how the elemenrs are located vertically. */
   padding: 60px 80px;  /*Defines inside marginals in elements*/
   gap: 40px;  /*Gap between flexbox -elements*/
