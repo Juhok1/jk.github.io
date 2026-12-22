@@ -38,9 +38,19 @@ body{
   color: #f2f2f2;
   transform: translateY(-20px), translateX(-10px);
 }
-
+.hero-text{
+  flex: 1;    /* Allows elements to set side by side*/
+}
 /* Oma profiilikuva */
-.hero-section .profile-image {
+.hero-section{
+  display: flex;  /*Flexbox is used*/
+  justify-content: space-between;    /* Defines how the elemenrs are located horizontally. Space between: there is as much space between the elements as possible. */
+  align-items: flex-start;  /*Defines how the elemenrs are located vertically. */
+  padding: 60px 80px;  /*Defines inside marginals in elements*/
+  gap: 40px;  /*Gap between flexbox -elements*/
+
+}
+.hero-section profile-image {
   display: block;
   width: 200px;
   height: 300px;
