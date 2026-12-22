@@ -12,7 +12,7 @@ function App() {
       <main>
         <section id="home" className="hero-section">
           <div className="hero-text">
-            <p className="eyebrow">OHJELMISTOKEHITTÄJÄ</p>
+            <p1 className="eyebrow">OHJELMISTOKEHITTÄJÄ</p1>
             <h1>Moi, mun nimi on Juho.</h1>
             <p>
               Opiskelen ohjelmistokehitystä ja rakennan
