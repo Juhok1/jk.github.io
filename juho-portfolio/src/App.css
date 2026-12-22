@@ -52,8 +52,8 @@ body{
 }
 .hero-section profile-image {
   display: block;
-  width: 200px;
-  height: 300px;
+  width: 100px;
+  height: 50px;
   object-fit: cover;
   border-radius: 12px;
 }
